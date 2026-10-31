@@ -29,6 +29,12 @@
     <loc>https://code-reference.squid-cache.org/cpu_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/compat_2debug_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/src_2debug_2debug_8cc_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/debug_8h_source.html</loc>
   </url>
   <url>
@@ -737,18 +743,6 @@
     <loc>https://code-reference.squid-cache.org/ProtocolData_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/acl_2Random_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2Random_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/acl_2Random_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2Random_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/RegexData_8cc_source.html</loc>
   </url>
   <url>
@@ -905,6 +899,42 @@
     <loc>https://code-reference.squid-cache.org/Answer_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/eui_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2Config_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ssl_2Config_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/DynamicGroupCfg_8cc_source.html</loc>
   </url>
   <url>
@@ -923,28 +953,76 @@
     <loc>https://code-reference.squid-cache.org/XactionRep_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/clients_2Client_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8h_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/clients_2Client_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/History_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/icap_2History_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/History_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/icap_2History_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/eui_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ssl_2Config_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/History_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/icap_2History_8cc_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/icap__log_8cc_source.html</loc>
@@ -1022,6 +1100,18 @@
     <loc>https://code-reference.squid-cache.org/Iterator_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Message_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Message_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/Service_8cc_source.html</loc>
   </url>
   <url>
@@ -1065,6 +1155,12 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ProtocolType_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/anyp_2ProtocolVersion_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2ProtocolVersion_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/TrafficMode_8h_source.html</loc>
@@ -1113,6 +1209,12 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/AuthAclState_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2fake_2fake_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2url__rewriters_2fake_2fake_8cc_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/basic__getpwnam__auth_8cc_source.html</loc>
@@ -1169,36 +1271,6 @@
     <loc>https://code-reference.squid-cache.org/valid_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/UserRequest_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/UserRequest_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/CredentialsCache_8cc_source.html</loc>
   </url>
   <url>
@@ -1214,15 +1286,6 @@
     <loc>https://code-reference.squid-cache.org/edir__ldapext_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/digest__file__auth_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/text__backend_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/text__backend_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/eDirectory_2digest__common_8h_source.html</loc>
   </url>
   <url>
@@ -1230,6 +1293,15 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/LDAP_2digest__common_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest__file__auth_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/text__backend_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/text__backend_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/eDirectory_2digest__pw__auth_8cc_source.html</loc>
@@ -1283,9 +1355,6 @@
     <loc>https://code-reference.squid-cache.org/ntlm__fake__auth_8cc_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/QueueNode_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/basic_2Scheme_8cc_source.html</loc>
   </url>
   <url>
@@ -1316,33 +1385,6 @@
     <loc>https://code-reference.squid-cache.org/Scheme_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/SchemeConfig_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemeConfig_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemesConfig_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemesConfig_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/State_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/State_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/toUtf_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/toUtf_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Type_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/basic_2User_8cc_source.html</loc>
   </url>
   <url>
@@ -1371,6 +1413,66 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/User_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/UserRequest_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/UserRequest_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/QueueNode_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemeConfig_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemeConfig_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemesConfig_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemesConfig_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/State_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/State_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/toUtf_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/toUtf_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Type_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/AuthReg_8cc_source.html</loc>
@@ -1460,6 +1562,18 @@
     <loc>https://code-reference.squid-cache.org/EnumIterator_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/base_2File_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2File_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2File_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2File_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/HardFun_8h_source.html</loc>
   </url>
   <url>
@@ -1503,6 +1617,18 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/PrecomputedCodeContext_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/acl_2Random_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2Random_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/acl_2Random_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2Random_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/RandomUuid_8cc_source.html</loc>
@@ -1647,6 +1773,18 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ClientRequestContext_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2Client_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2Client_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/FtpClient_8cc_source.html</loc>
@@ -1829,10 +1967,19 @@
     <loc>https://code-reference.squid-cache.org/CpuAffinitySet_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/compat_2debug_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/debug_2Messages_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/src_2debug_2debug_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/ipc_2Messages_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/debug_2Stream_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Stream_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/sbuf_2Stream_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/defines_8h_source.html</loc>
@@ -2234,6 +2381,18 @@
     <loc>https://code-reference.squid-cache.org/Format_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/format_2Quoting_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/html_2Quoting_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Quoting_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/html_2Quoting_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/Token_8cc_source.html</loc>
   </url>
   <url>
@@ -2345,42 +2504,6 @@
     <loc>https://code-reference.squid-cache.org/fs__io_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Parsing_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Parsing_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/FwdState_8cc_source.html</loc>
   </url>
   <url>
@@ -2423,87 +2546,6 @@
     <loc>https://code-reference.squid-cache.org/ChildConfig_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/acl_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/anyp_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/clients_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/comm_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/dns_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/error_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/fs_2rock_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/helper_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ip_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2mem_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mem_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/sbuf_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/security_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/servers_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/store_2forward_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/time_2forward_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/protocol__defines_8h_source.html</loc>
   </url>
   <url>
@@ -2511,18 +2553,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Reply_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/helper_2Request_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Request_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Request_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Request_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ReservationId_8cc_source.html</loc>
@@ -2546,18 +2576,6 @@
     <loc>https://code-reference.squid-cache.org/htcp_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/format_2Quoting_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/html_2Quoting_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Quoting_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/html_2Quoting_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/http_8cc_source.html</loc>
   </url>
   <url>
@@ -2568,18 +2586,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ContentLengthInterpreter_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Message_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Message_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/MethodType_8h_source.html</loc>
@@ -2615,24 +2621,6 @@
     <loc>https://code-reference.squid-cache.org/TeChunkedParser_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/anyp_2ProtocolVersion_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2ProtocolVersion_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/RegisteredHeaders_8cc_source.html</loc>
   </url>
   <url>
@@ -2664,21 +2652,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Stream_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/debug_2Stream_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Stream_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/sbuf_2Stream_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2fake_2fake_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2url__rewriters_2fake_2fake_8cc_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/rredir_8cc_source.html</loc>
@@ -2873,10 +2846,10 @@
     <loc>https://code-reference.squid-cache.org/QosConfig_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/ip_2tools_8h_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/ip_2tools_8cc_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/tools_8h_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/tools_8cc_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ipc_8cc_source.html</loc>
@@ -2892,42 +2865,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/FdNotes_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Kid_8cc_source.html</loc>
@@ -2984,12 +2921,6 @@
     <loc>https://code-reference.squid-cache.org/MemMap_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/debug_2Messages_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Messages_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/Port_8cc_source.html</loc>
   </url>
   <url>
@@ -3018,15 +2949,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/RequestId_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Response_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Response_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Response_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/SharedListen_8cc_source.html</loc>
@@ -3107,91 +3029,7 @@
     <loc>https://code-reference.squid-cache.org/access__log_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/eui_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ssl_2Config_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/eui_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2Config_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ssl_2Config_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/CustomLog_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2File_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2File_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2File_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2File_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/log__file__daemon_8cc_source.html</loc>
@@ -3527,6 +3365,30 @@
     <loc>https://code-reference.squid-cache.org/BinaryTokenizer_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Parsing_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Parsing_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/pconn_8cc_source.html</loc>
   </url>
   <url>
@@ -3794,18 +3656,6 @@
     <loc>https://code-reference.squid-cache.org/ServerOptions_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/security_2Session_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Session_8cc_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/security_2Session_8h_source.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Session_8h_source.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/FtpServer_8cc_source.html</loc>
   </url>
   <url>
@@ -3824,6 +3674,123 @@
     <loc>https://code-reference.squid-cache.org/Server_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/acl_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/anyp_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/comm_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/dns_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/error_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/fs_2rock_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/helper_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ip_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2mem_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mem_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/proxyp_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/sbuf_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/servers_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/store_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/time_2forward_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/Pdu_8cc_source.html</loc>
   </url>
   <url>
@@ -3836,10 +3803,43 @@
     <loc>https://code-reference.squid-cache.org/snmp_2Request_8cc_source.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/helper_2Request_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Request_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Request_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Request_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/mgr_2Response_8cc_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/snmp_2Response_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Response_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Response_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Response_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2Session_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Session_8cc_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2Session_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Session_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Var_8cc_source.html</loc>
@@ -4553,10 +4553,10 @@
     <loc>https://code-reference.squid-cache.org/TimeOrTag_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/ip_2tools_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/ip_2tools_8h_source.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/tools_8cc_source.html</loc>
+    <loc>https://code-reference.squid-cache.org/tools_8h_source.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Transients_8cc_source.html</loc>
@@ -4671,6 +4671,12 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/cpu_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/compat_2debug_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/src_2debug_2debug_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/debug_8h.html</loc>
@@ -5411,18 +5417,6 @@
     <loc>https://code-reference.squid-cache.org/ProtocolData_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/acl_2Random_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2Random_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/acl_2Random_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2Random_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/RegexData_8cc.html</loc>
   </url>
   <url>
@@ -5579,6 +5573,42 @@
     <loc>https://code-reference.squid-cache.org/Answer_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/eui_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2Config_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ssl_2Config_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/DynamicGroupCfg_8cc.html</loc>
   </url>
   <url>
@@ -5597,28 +5627,76 @@
     <loc>https://code-reference.squid-cache.org/XactionRep_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/clients_2Client_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8h.html</loc>
+    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/clients_2Client_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/History_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/icap_2History_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/History_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/icap_2History_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/eui_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ssl_2Config_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/History_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/icap_2History_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/icap__log_8cc.html</loc>
@@ -5696,6 +5774,18 @@
     <loc>https://code-reference.squid-cache.org/Iterator_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Message_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Message_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/notes_8dox.html</loc>
   </url>
   <url>
@@ -5744,6 +5834,12 @@
     <loc>https://code-reference.squid-cache.org/ProtocolType_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/anyp_2ProtocolVersion_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2ProtocolVersion_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/TrafficMode_8h.html</loc>
   </url>
   <url>
@@ -5790,6 +5886,12 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/AuthAclState_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2basic_2fake_2fake_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2url__rewriters_2fake_2fake_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/basic__getpwnam__auth_8cc.html</loc>
@@ -5846,36 +5948,6 @@
     <loc>https://code-reference.squid-cache.org/valid_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/UserRequest_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/UserRequest_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/CredentialsCache_8cc.html</loc>
   </url>
   <url>
@@ -5891,15 +5963,6 @@
     <loc>https://code-reference.squid-cache.org/edir__ldapext_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/digest__file__auth_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/text__backend_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/text__backend_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/eDirectory_2digest__common_8h.html</loc>
   </url>
   <url>
@@ -5907,6 +5970,15 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/LDAP_2digest__common_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest__file__auth_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/text__backend_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/text__backend_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/eDirectory_2digest__pw__auth_8cc.html</loc>
@@ -5960,9 +6032,6 @@
     <loc>https://code-reference.squid-cache.org/ntlm__fake__auth_8cc.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/QueueNode_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/basic_2Scheme_8cc.html</loc>
   </url>
   <url>
@@ -5993,33 +6062,6 @@
     <loc>https://code-reference.squid-cache.org/Scheme_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/SchemeConfig_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemeConfig_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemesConfig_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/SchemesConfig_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/State_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/State_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/toUtf_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/toUtf_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Type_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/basic_2User_8cc.html</loc>
   </url>
   <url>
@@ -6048,6 +6090,66 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/User_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/UserRequest_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/basic_2UserRequest_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/digest_2UserRequest_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/negotiate_2UserRequest_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ntlm_2UserRequest_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/UserRequest_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/QueueNode_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemeConfig_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemeConfig_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemesConfig_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/SchemesConfig_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/State_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/State_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/toUtf_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/toUtf_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Type_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/AuthReg_8cc.html</loc>
@@ -6143,6 +6245,18 @@
     <loc>https://code-reference.squid-cache.org/EnumIterator_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/base_2File_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2File_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2File_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2File_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/HardFun_8h.html</loc>
   </url>
   <url>
@@ -6186,6 +6300,18 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/PrecomputedCodeContext_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/acl_2Random_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2Random_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/acl_2Random_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2Random_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/RandomUuid_8cc.html</loc>
@@ -6330,6 +6456,18 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ClientRequestContext_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2Client_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Client_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2Client_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/FtpClient_8cc.html</loc>
@@ -6515,10 +6653,19 @@
     <loc>https://code-reference.squid-cache.org/CpuAffinitySet_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/compat_2debug_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/debug_2Messages_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/src_2debug_2debug_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/ipc_2Messages_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/debug_2Stream_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2Stream_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/sbuf_2Stream_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/defines_8h.html</loc>
@@ -6920,6 +7067,18 @@
     <loc>https://code-reference.squid-cache.org/Format_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/format_2Quoting_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/html_2Quoting_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/format_2Quoting_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/html_2Quoting_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/Token_8cc.html</loc>
   </url>
   <url>
@@ -7031,42 +7190,6 @@
     <loc>https://code-reference.squid-cache.org/fs__io_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Elements_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Elements_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Elements_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2Elements_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Parsing_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/Parsing_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/FwdState_8cc.html</loc>
   </url>
   <url>
@@ -7109,87 +7232,6 @@
     <loc>https://code-reference.squid-cache.org/ChildConfig_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/acl_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/anyp_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/clients_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/comm_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/dns_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/error_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/fs_2rock_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/helper_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ip_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2mem_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mem_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/proxyp_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/sbuf_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/security_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/servers_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/store_2forward_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/time_2forward_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/protocol__defines_8h.html</loc>
   </url>
   <url>
@@ -7197,18 +7239,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Reply_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/helper_2Request_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Request_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Request_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Request_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ReservationId_8cc.html</loc>
@@ -7232,18 +7262,6 @@
     <loc>https://code-reference.squid-cache.org/htcp_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/format_2Quoting_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/html_2Quoting_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Quoting_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/html_2Quoting_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/http_8cc.html</loc>
   </url>
   <url>
@@ -7254,18 +7272,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ContentLengthInterpreter_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Message_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Message_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Message_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/MethodType_8h.html</loc>
@@ -7301,24 +7307,6 @@
     <loc>https://code-reference.squid-cache.org/TeChunkedParser_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/anyp_2ProtocolVersion_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2ProtocolVersion_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/RegisteredHeaders_8cc.html</loc>
   </url>
   <url>
@@ -7350,21 +7338,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Stream_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/debug_2Stream_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2Stream_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/sbuf_2Stream_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2fake_2fake_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/http_2url__rewriters_2fake_2fake_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/rredir_8cc.html</loc>
@@ -7559,10 +7532,10 @@
     <loc>https://code-reference.squid-cache.org/QosConfig_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/ip_2tools_8h.html</loc>
+    <loc>https://code-reference.squid-cache.org/ip_2tools_8cc.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/tools_8h.html</loc>
+    <loc>https://code-reference.squid-cache.org/tools_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/ipc_8cc.html</loc>
@@ -7578,42 +7551,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/FdNotes_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Kid_8cc.html</loc>
@@ -7670,12 +7607,6 @@
     <loc>https://code-reference.squid-cache.org/MemMap_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/debug_2Messages_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Messages_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/Port_8cc.html</loc>
   </url>
   <url>
@@ -7704,15 +7635,6 @@
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/RequestId_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ipc_2Response_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/mgr_2Response_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Response_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/SharedListen_8cc.html</loc>
@@ -7793,91 +7715,7 @@
     <loc>https://code-reference.squid-cache.org/access__log_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/eui_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ssl_2Config_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2ecap_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/adaptation_2icap_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2basic_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2digest_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2negotiate_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/auth_2ntlm_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/eui_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/format_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2Config_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/ssl_2Config_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/CustomLog_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2File_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2File_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/base_2File_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/log_2File_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/log__file__daemon_8cc.html</loc>
@@ -8213,6 +8051,30 @@
     <loc>https://code-reference.squid-cache.org/BinaryTokenizer_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2Tokenizer_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2Tokenizer_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Parsing_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ftp_2Parsing_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/Parsing_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/pconn_8cc.html</loc>
   </url>
   <url>
@@ -8480,18 +8342,6 @@
     <loc>https://code-reference.squid-cache.org/ServerOptions_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/security_2Session_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Session_8cc.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/security_2Session_8h.html</loc>
-  </url>
-  <url>
-    <loc>https://code-reference.squid-cache.org/snmp_2Session_8h.html</loc>
-  </url>
-  <url>
     <loc>https://code-reference.squid-cache.org/FtpServer_8cc.html</loc>
   </url>
   <url>
@@ -8510,6 +8360,123 @@
     <loc>https://code-reference.squid-cache.org/Server_8h.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/acl_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/adaptation_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/anyp_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/auth_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/base_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/clients_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/comm_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/dns_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/error_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/fs_2rock_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/helper_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/http_2one_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ip_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2mem_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/log_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mem_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/parser_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/proxyp_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/sbuf_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/servers_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/store_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/time_2forward_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Forwarder_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Forwarder_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Forwarder_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Inquirer_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Inquirer_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Inquirer_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/Pdu_8cc.html</loc>
   </url>
   <url>
@@ -8522,10 +8489,43 @@
     <loc>https://code-reference.squid-cache.org/snmp_2Request_8cc.html</loc>
   </url>
   <url>
+    <loc>https://code-reference.squid-cache.org/helper_2Request_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Request_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Request_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Request_8h.html</loc>
+  </url>
+  <url>
     <loc>https://code-reference.squid-cache.org/mgr_2Response_8cc.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/snmp_2Response_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/ipc_2Response_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/mgr_2Response_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Response_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2Session_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Session_8cc.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/security_2Session_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://code-reference.squid-cache.org/snmp_2Session_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Var_8cc.html</loc>
@@ -9239,10 +9239,10 @@
     <loc>https://code-reference.squid-cache.org/TimeOrTag_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/ip_2tools_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/ip_2tools_8h.html</loc>
   </url>
   <url>
-    <loc>https://code-reference.squid-cache.org/tools_8cc.html</loc>
+    <loc>https://code-reference.squid-cache.org/tools_8h.html</loc>
   </url>
   <url>
     <loc>https://code-reference.squid-cache.org/Transients_8cc.html</loc>
