@@ -246,8 +246,8 @@ var NAVTREEINDEX159 =
 "negotiate__kerberos__pac_8cc.html":[10,0,0,5,3,2,0,3],
 "negotiate__kerberos__pac_8cc_source.html":[10,0,0,5,3,2,0,3],
 "negotiate__sspi__auth_8cc.html":[10,0,0,5,3,2,1,0],
-"negotiate__sspi__auth_8cc.html#a08516147f9c905c1b904b819f3f286c4":[10,0,0,5,3,2,1,0,2],
-"negotiate__sspi__auth_8cc.html#a0d9fb5f908ee76a4501708f35c6e4a7c":[10,0,0,5,3,2,1,0,6],
-"negotiate__sspi__auth_8cc.html#a0ddf1224851353fc92bfbff6f499fa97":[10,0,0,5,3,2,1,0,3],
-"negotiate__sspi__auth_8cc.html#a355be265a7c398eda2c2025849b74739":[10,0,0,5,3,2,1,0,0]
+"negotiate__sspi__auth_8cc.html#a0d9fb5f908ee76a4501708f35c6e4a7c":[10,0,0,5,3,2,1,0,3],
+"negotiate__sspi__auth_8cc.html#a0ddf1224851353fc92bfbff6f499fa97":[10,0,0,5,3,2,1,0,0],
+"negotiate__sspi__auth_8cc.html#a4be4dc6af156cd21ce6bce224329372d":[10,0,0,5,3,2,1,0,1],
+"negotiate__sspi__auth_8cc.html#a64a6014565bb3e03294ec4a952d5add0":[10,0,0,5,3,2,1,0,4]
 };

@@ -95,7 +95,8 @@ $(document).ready(function(){initNavTree('protocol__defines_8h.html',''); initRe
   <div class="headertitle"><div class="title">protocol_defines.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
+<div class="textblock"><code>#include &lt;cstdio&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for protocol_defines.h:</div>
 <div class="dyncontent">
@@ -123,6 +124,14 @@ Macros</h2></td></tr>
 <tr class="separator:ae4ea47072b37612eeed1bb81e3d5091b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5335416d1b010ebc6dbd49fb7ea9978d" id="r_a5335416d1b010ebc6dbd49fb7ea9978d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="protocol__defines_8h.html#a5335416d1b010ebc6dbd49fb7ea9978d">SEND_TT</a>(x)&#160;&#160;&#160;std::cout &lt;&lt; &quot;TT &quot; &lt;&lt; x &lt;&lt; std::endl</td></tr>
 <tr class="separator:a5335416d1b010ebc6dbd49fb7ea9978d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a355be265a7c398eda2c2025849b74739" id="r_a355be265a7c398eda2c2025849b74739"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="protocol__defines_8h.html#a355be265a7c398eda2c2025849b74739">SEND</a>(X)&#160;&#160;&#160;do { <a class="el" href="compat_2debug_8cc.html#adacf73b93ca6fa3985f2999f7d6b3b29">debug</a>(&quot;sending '%s' to squid\n&quot;, X); printf(X &quot;\n&quot;); } while (false)</td></tr>
+<tr class="separator:a355be265a7c398eda2c2025849b74739"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a642b712d8ada1d4dd2a676f4ba932ca7" id="r_a642b712d8ada1d4dd2a676f4ba932ca7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="protocol__defines_8h.html#a642b712d8ada1d4dd2a676f4ba932ca7">SEND2</a>(X, ...)&#160;&#160;&#160;do { <a class="el" href="compat_2debug_8cc.html#adacf73b93ca6fa3985f2999f7d6b3b29">debug</a>(&quot;sending '&quot; X &quot;' to squid\n&quot;, __VA_ARGS__); printf(X &quot;\n&quot;, __VA_ARGS__); } while (false)</td></tr>
+<tr class="separator:a642b712d8ada1d4dd2a676f4ba932ca7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b1a16448170bbc69648b3ac4fe39f2c" id="r_a6b1a16448170bbc69648b3ac4fe39f2c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="protocol__defines_8h.html#a6b1a16448170bbc69648b3ac4fe39f2c">SEND3</a>(X, ...)&#160;&#160;&#160;<a class="el" href="protocol__defines_8h.html#a642b712d8ada1d4dd2a676f4ba932ca7">SEND2</a>(X, __VA_ARGS__)</td></tr>
+<tr class="separator:a6b1a16448170bbc69648b3ac4fe39f2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfe2711f46cb417a7342be1e89e98dc4" id="r_acfe2711f46cb417a7342be1e89e98dc4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="protocol__defines_8h.html#acfe2711f46cb417a7342be1e89e98dc4">SEND4</a>(X, ...)&#160;&#160;&#160;<a class="el" href="protocol__defines_8h.html#a642b712d8ada1d4dd2a676f4ba932ca7">SEND2</a>(X, __VA_ARGS__)</td></tr>
+<tr class="separator:acfe2711f46cb417a7342be1e89e98dc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="a45e51a24e85e66cdb49ac618c518d73f" name="a45e51a24e85e66cdb49ac618c518d73f"></a>
@@ -137,7 +146,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00048">48</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00049">49</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
@@ -157,7 +166,117 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00060">60</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00061">61</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+
+</div>
+</div>
+<a id="a355be265a7c398eda2c2025849b74739" name="a355be265a7c398eda2c2025849b74739"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a355be265a7c398eda2c2025849b74739">&#9670;&#160;</a></span>SEND</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SEND</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname">X</td><td>)</td>
+          <td>&#160;&#160;&#160;do { <a class="el" href="compat_2debug_8cc.html#adacf73b93ca6fa3985f2999f7d6b3b29">debug</a>(&quot;sending '%s' to squid\n&quot;, X); printf(X &quot;\n&quot;); } while (false)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00070">70</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+
+</div>
+</div>
+<a id="a642b712d8ada1d4dd2a676f4ba932ca7" name="a642b712d8ada1d4dd2a676f4ba932ca7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a642b712d8ada1d4dd2a676f4ba932ca7">&#9670;&#160;</a></span>SEND2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SEND2</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname">X, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname"><em>...</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td>&#160;&#160;&#160;do { <a class="el" href="compat_2debug_8cc.html#adacf73b93ca6fa3985f2999f7d6b3b29">debug</a>(&quot;sending '&quot; X &quot;' to squid\n&quot;, __VA_ARGS__); printf(X &quot;\n&quot;, __VA_ARGS__); } while (false)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00071">71</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+
+</div>
+</div>
+<a id="a6b1a16448170bbc69648b3ac4fe39f2c" name="a6b1a16448170bbc69648b3ac4fe39f2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b1a16448170bbc69648b3ac4fe39f2c">&#9670;&#160;</a></span>SEND3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SEND3</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname">X, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname"><em>...</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td>&#160;&#160;&#160;<a class="el" href="protocol__defines_8h.html#a642b712d8ada1d4dd2a676f4ba932ca7">SEND2</a>(X, __VA_ARGS__)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00072">72</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+
+</div>
+</div>
+<a id="acfe2711f46cb417a7342be1e89e98dc4" name="acfe2711f46cb417a7342be1e89e98dc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfe2711f46cb417a7342be1e89e98dc4">&#9670;&#160;</a></span>SEND4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SEND4</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname">X, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname"><em>...</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td>&#160;&#160;&#160;<a class="el" href="protocol__defines_8h.html#a642b712d8ada1d4dd2a676f4ba932ca7">SEND2</a>(X, __VA_ARGS__)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00073">73</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
@@ -177,7 +296,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00057">57</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00058">58</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
@@ -197,7 +316,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00054">54</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00055">55</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
@@ -217,7 +336,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00051">51</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00052">52</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
@@ -237,7 +356,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00063">63</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="protocol__defines_8h_source.html#l00064">64</a> of file <a class="el" href="protocol__defines_8h_source.html">protocol_defines.h</a>.</p>
 
 </div>
 </div>
