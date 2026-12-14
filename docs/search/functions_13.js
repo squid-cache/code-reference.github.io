@@ -293,7 +293,7 @@ var searchData=
   ['shutdowncleanup_290',['shutdownCleanup',['../classAuth_1_1Scheme.html#a67ee340434a5b8a7a396081c565fda4e',1,'Auth::Scheme']]],
   ['sig_5fchild_291',['sig_child',['../main_8cc.html#a62c7e8b304724d46897e290f7fb11501',1,'sig_child(int sig):&#160;main.cc'],['../tools_8h.html#a62c7e8b304724d46897e290f7fb11501',1,'sig_child(int sig):&#160;main.cc']]],
   ['sig_5fshutdown_292',['sig_shutdown',['../tools_8h.html#a990097f7ea65255069520e2ce26b3b38',1,'tools.h']]],
-  ['sign_293',['sign',['../testSBuf_8cc.html#a805cd3286f7e96b5e75c482e16572dab',1,'sign(int v):&#160;testSBuf.cc'],['../ssl_2gadgets_8cc.html#a240d8bd5224b2fa4c029b685879689ca',1,'Sign(Security::Certificate &amp;cert, const Security::PrivateKeyPointer &amp;key, const EVP_MD &amp;availableDigest):&#160;gadgets.cc']]],
+  ['sign_293',['sign',['../ssl_2gadgets_8cc.html#a240d8bd5224b2fa4c029b685879689ca',1,'Sign(Security::Certificate &amp;cert, const Security::PrivateKeyPointer &amp;key, const EVP_MD &amp;availableDigest):&#160;gadgets.cc'],['../testSBuf_8cc.html#a805cd3286f7e96b5e75c482e16572dab',1,'sign(int v):&#160;testSBuf.cc']]],
   ['signaled_294',['signaled',['../classKid.html#ac5e02ca8aa1004d14ae08c0c6a861a84',1,'Kid::signaled() const'],['../classKid.html#afe387c39e6a3575600056a1b860988a8',1,'Kid::signaled(int sgnl) const'],['../classIpc_1_1QueueReader.html#ad89017e32137764664b6eb5721a08e7e',1,'Ipc::QueueReader::signaled()']]],
   ['signwithdigest_295',['signWithDigest',['../ssl_2gadgets_8cc.html#a0444a962303c3690fc814ce6ad3c0a9f',1,'gadgets.cc']]],
   ['sigtrap_296',['SigTrap',['../ext__edirectory__userip__acl_8cc.html#acccf369b2c8e280c20f8c5edf7c06e05',1,'ext_edirectory_userip_acl.cc']]],

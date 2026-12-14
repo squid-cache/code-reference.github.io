@@ -1,9 +1,5 @@
 var NAVTREEINDEX166 =
 {
-"ssl_2gadgets_8h.html#a34fb8e232d63350ec4b93e0cf045e773":[10,0,0,5,31,15,5],
-"ssl_2gadgets_8h.html#a364f10637b25ff6176f9cebbb2f25717":[10,0,0,5,31,15,4],
-"ssl_2gadgets_8h.html#a3bfba25b15c5254ae385f799348fbcfa":[10,0,0,5,31,15,9],
-"ssl_2gadgets_8h.html#a43e6998ba110ce6eb47c758eea5fb7fa":[10,0,0,5,31,15,0],
 "ssl_2gadgets_8h.html#a461b43d5bb04a3bb990826b943eeeef0":[10,0,0,5,31,15,15],
 "ssl_2gadgets_8h.html#a4ebf11fac9d720fab146f601720625b5":[10,0,0,5,31,15,32],
 "ssl_2gadgets_8h.html#a56b5528e9e21772db1d427d6bac2b952":[10,0,0,5,31,15,2],
@@ -249,5 +245,9 @@ var NAVTREEINDEX166 =
 "store_8cc.html#aff72a596f237f86af48a1c0e1402d1c5":[10,0,0,5,297,27],
 "store_8cc_source.html":[10,0,0,5,297],
 "store__client_8cc.html":[10,0,0,5,299],
-"store__client_8cc.html#a06631df680fe4de46f305a34874175f9":[10,0,0,5,299,7]
+"store__client_8cc.html#a06631df680fe4de46f305a34874175f9":[10,0,0,5,299,7],
+"store__client_8cc.html#a1d6f3137e148014416e0812a317f853f":[10,0,0,5,299,1],
+"store__client_8cc.html#a2fd2037662d89a828948fdb1182b963b":[10,0,0,5,299,4],
+"store__client_8cc.html#a652a92ca8069f323a00b7b3fc1a6e8ab":[10,0,0,5,299,5],
+"store__client_8cc.html#a9bd5f841a5530b266cde2d9a6319a74b":[10,0,0,5,299,6]
 };

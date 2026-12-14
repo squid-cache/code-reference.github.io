@@ -16,6 +16,5 @@ var store__repl__heap_8cc =
     [ "heap_walkDone", "store__repl__heap_8cc.html#ad3b2d8c5178fe6fd1cb47f3c06315950", null ],
     [ "heap_walkInit", "store__repl__heap_8cc.html#a0d3b9436a439d20fb3d4b04ccd6e49b1", null ],
     [ "heap_walkNext", "store__repl__heap_8cc.html#a1878337ffbe3fb1fe11074c9d24c6197", null ],
-    [ "createRemovalPolicy_heap", "store__repl__heap_8cc.html#ada4c1fb2fd7b961d6d3c73570d438c22", null ],
-    [ "nr_heap_policies", "store__repl__heap_8cc.html#ac7701dd2067ab46ee8776ef5276f9cb1", null ]
+    [ "createRemovalPolicy_heap", "store__repl__heap_8cc.html#ada4c1fb2fd7b961d6d3c73570d438c22", null ]
 ];

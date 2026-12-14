@@ -12,6 +12,5 @@ var cbdata_8cc =
     [ "cbdataReferenceValid", "cbdata_8cc.html#aa6ed5c53b844c6f8f3e7c39daa051835", null ],
     [ "CbdataTable", "cbdata_8cc.html#aebdb3f057f589919a6f836d949b4dee6", null ],
     [ "cbdata_index", "cbdata_8cc.html#ac41fd6b51cecc29263e6d1e8f7c3c101", null ],
-    [ "cbdata_types", "cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be", null ],
-    [ "cbdataCount", "cbdata_8cc.html#a832bd3db6da87868de7331a9eec8b860", null ]
+    [ "cbdata_types", "cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be", null ]
 ];

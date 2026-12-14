@@ -1,8 +1,5 @@
 var NAVTREEINDEX159 =
 {
-"namespaceSecurity_1_1Io.html#a87163bef127542d8faefe3fc1ddbbc72":[8,0,26,0,0],
-"namespaceSecurity_1_1Io.html#a87163bef127542d8faefe3fc1ddbbc72a4dcc1f2ad76fe74b9a4ef3efff1f3739":[8,0,26,0,0,0],
-"namespaceSecurity_1_1Io.html#a87163bef127542d8faefe3fc1ddbbc72ac537b96a4da17ef524a7be0e56f31206":[8,0,26,0,0,1],
 "namespaceSnmp.html":[8,0,27],
 "namespaceSnmp.html#a160a9ce3d57b106ef357018c8cc640e4":[8,0,27,7],
 "namespaceSsl.html":[8,0,28],
@@ -249,5 +246,8 @@ var NAVTREEINDEX159 =
 "negotiate__sspi__auth_8cc.html#a0d9fb5f908ee76a4501708f35c6e4a7c":[10,0,0,5,3,2,1,0,3],
 "negotiate__sspi__auth_8cc.html#a0ddf1224851353fc92bfbff6f499fa97":[10,0,0,5,3,2,1,0,0],
 "negotiate__sspi__auth_8cc.html#a4be4dc6af156cd21ce6bce224329372d":[10,0,0,5,3,2,1,0,1],
-"negotiate__sspi__auth_8cc.html#a64a6014565bb3e03294ec4a952d5add0":[10,0,0,5,3,2,1,0,4]
+"negotiate__sspi__auth_8cc.html#a64a6014565bb3e03294ec4a952d5add0":[10,0,0,5,3,2,1,0,4],
+"negotiate__sspi__auth_8cc.html#a73a4d6ff259843ba9e7dc920fc2eb87b":[10,0,0,5,3,2,1,0,2],
+"negotiate__sspi__auth_8cc.html#a9e93d1e659ef354af9b2bb1d65049488":[10,0,0,5,3,2,1,0,6],
+"negotiate__sspi__auth_8cc.html#adbc58ec1cf2b8e3feb86f1569c276f2e":[10,0,0,5,3,2,1,0,5]
 };

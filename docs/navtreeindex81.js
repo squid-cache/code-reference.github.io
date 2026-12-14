@@ -1,7 +1,5 @@
 var NAVTREEINDEX81 =
 {
-"classHttpHeaderEntry.html#a050d4ae5ab8ecf5cc8619c4e6b5682a5":[9,0,342,8],
-"classHttpHeaderEntry.html#a4dd4adacea1e2c2d0f22144272016722":[9,0,342,3],
 "classHttpHeaderEntry.html#a5a57c58b75b1f8563de3eac23e47eb72":[9,0,342,2],
 "classHttpHeaderEntry.html#a79f95430f556e2790c4ef8dea57bed23":[9,0,342,6],
 "classHttpHeaderEntry.html#a7c6bd52436616da123d518d8c0f35a05":[9,0,342,5],
@@ -249,5 +247,7 @@ var NAVTREEINDEX81 =
 "classHttpRequestMethod.html#a4851912268374a062e4498b383312f93":[9,0,348,12],
 "classHttpRequestMethod.html#a4efa328d87cb3bb4edb7468ff296c9fd":[9,0,348,18],
 "classHttpRequestMethod.html#a62e53a6953b813370bade644f30927b3":[9,0,348,11],
-"classHttpRequestMethod.html#a6465c1d07259e449092f3424a2695e47":[9,0,348,13]
+"classHttpRequestMethod.html#a6465c1d07259e449092f3424a2695e47":[9,0,348,13],
+"classHttpRequestMethod.html#a6bbbc4d33d262d5502ed8563d7d7a6ca":[9,0,348,17],
+"classHttpRequestMethod.html#a76e99c686ec486f3e481312efe5bd26b":[9,0,348,6]
 };

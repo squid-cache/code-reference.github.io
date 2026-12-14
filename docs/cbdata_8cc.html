@@ -145,8 +145,6 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a832bd3db6da87868de7331a9eec8b860" id="r_a832bd3db6da87868de7331a9eec8b860"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="stub__fd_8cc.html#a490d5097953ca1717c1cb2f05251ce45">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cbdata_8cc.html#a832bd3db6da87868de7331a9eec8b860">cbdataCount</a> = 0</td></tr>
-<tr class="separator:a832bd3db6da87868de7331a9eec8b860"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac41fd6b51cecc29263e6d1e8f7c3c101" id="r_ac41fd6b51cecc29263e6d1e8f7c3c101"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structCBDataIndex.html">CBDataIndex</a>  *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cbdata_8cc.html#ac41fd6b51cecc29263e6d1e8f7c3c101">cbdata_index</a> = nullptr</td></tr>
 <tr class="separator:ac41fd6b51cecc29263e6d1e8f7c3c101"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b24dd0e1d8ec03fae9da0623849d9be" id="r_a4b24dd0e1d8ec03fae9da0623849d9be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="stub__fd_8cc.html#a490d5097953ca1717c1cb2f05251ce45">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be">cbdata_types</a> = 0</td></tr>
@@ -187,7 +185,7 @@ Variables</h2></td></tr>
 <p>Create a run-time registration for the class type with cbdata memory allocator.</p>
 <dl class="section note"><dt>Note</dt><dd>For internal CBDATA use only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00122">122</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00120">120</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="cbdata_8cc.html#ac41fd6b51cecc29263e6d1e8f7c3c101">cbdata_index</a>, <a class="el" href="cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be">cbdata_types</a>, <a class="el" href="Pool_8h.html#aa56fddcad811ede94a4f03f22a69e676">memPoolCreate</a>, <a class="el" href="structCBDataIndex.html#aea0fc6f6fd755c1963e726609b4efcb8">CBDataIndex::pool</a>, <a class="el" href="ModDevPoll_8cc.html#a439227feff9d7f55384e8780cfc2eb82">size</a>, <a class="el" href="negotiate__wrapper_8cc.html#a6af5faec3f9662b20ffc9903f923dec0">xmalloc</a>, and <a class="el" href="xalloc_8cc.html#a81d9c1608ccb03c0658d0f66ee66be1e">xrealloc()</a>.</p>
 
@@ -211,9 +209,9 @@ Variables</h2></td></tr>
 <p>Allocates a new entry of a registered CBDATA type.</p>
 <dl class="section note"><dt>Note</dt><dd>For internal CBDATA use only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00150">150</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00148">148</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="classMem_1_1Allocator.html#adf8e1d67e87828fb50fa52b5add00050">Mem::Allocator::alloc()</a>, <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="cbdata_8cc.html#ac41fd6b51cecc29263e6d1e8f7c3c101">cbdata_index</a>, <a class="el" href="cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be">cbdata_types</a>, <a class="el" href="cbdata_8cc.html#a832bd3db6da87868de7331a9eec8b860">cbdataCount</a>, <a class="el" href="cbdata_8cc.html#aebdb3f057f589919a6f836d949b4dee6">CbdataTable()</a>, <a class="el" href="classcbdata.html#ad25cd3cff6d9ab909d1ee658aa6f3bb6">cbdata::cookie</a>, <a class="el" href="classcbdata.html#a0bfc977783c5ea27bce2895b9be00dc2">cbdata::Cookie</a>, <a class="el" href="classcbdata.html#aee4ea838b5f703926038daa6320ee3ce">cbdata::data</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, <a class="el" href="classcbdata.html#a947c52f1b64394685621d75b532cac78">cbdata::locks</a>, <a class="el" href="structCBDataIndex.html#aea0fc6f6fd755c1963e726609b4efcb8">CBDataIndex::pool</a>, <a class="el" href="classcbdata.html#ad7bf08cf3b21ea64717f62cb4975a516">cbdata::type</a>, and <a class="el" href="classcbdata.html#a936f93c40e45d54c8eb1ff4d5fd0771a">cbdata::valid</a>.</p>
+<p class="reference">References <a class="el" href="classMem_1_1Allocator.html#adf8e1d67e87828fb50fa52b5add00050">Mem::Allocator::alloc()</a>, <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="cbdata_8cc.html#ac41fd6b51cecc29263e6d1e8f7c3c101">cbdata_index</a>, <a class="el" href="cbdata_8cc.html#a4b24dd0e1d8ec03fae9da0623849d9be">cbdata_types</a>, <a class="el" href="cbdata_8cc.html#aebdb3f057f589919a6f836d949b4dee6">CbdataTable()</a>, <a class="el" href="classcbdata.html#ad25cd3cff6d9ab909d1ee658aa6f3bb6">cbdata::cookie</a>, <a class="el" href="classcbdata.html#a0bfc977783c5ea27bce2895b9be00dc2">cbdata::Cookie</a>, <a class="el" href="classcbdata.html#aee4ea838b5f703926038daa6320ee3ce">cbdata::data</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, <a class="el" href="classcbdata.html#a947c52f1b64394685621d75b532cac78">cbdata::locks</a>, <a class="el" href="structCBDataIndex.html#aea0fc6f6fd755c1963e726609b4efcb8">CBDataIndex::pool</a>, <a class="el" href="classcbdata.html#ad7bf08cf3b21ea64717f62cb4975a516">cbdata::type</a>, and <a class="el" href="classcbdata.html#a936f93c40e45d54c8eb1ff4d5fd0771a">cbdata::valid</a>.</p>
 
 </div>
 </div>
@@ -237,7 +235,7 @@ Variables</h2></td></tr>
 <p><a class="el" href="cbdata_8h.html#a178af3acec8011dd955016f69e307037">cbdataReferenceDone()</a> must still be called for any active references to the cbdata entry. The cbdata entry will be freed only when the last reference is removed.</p>
 <dl class="section note"><dt>Note</dt><dd>For internal CBDATA use only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00208">208</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00204">204</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="cbdata_8cc.html#ad60cc8f2b3ff28071d1a1625105192b7">cbdataRealFree()</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, and <a class="el" href="classcbdata.html#aa74f4dc3e220cbc0f0116c4034412a5e">cbdata::FromUserData()</a>.</p>
 
@@ -259,7 +257,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00226">226</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00222">222</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, <a class="el" href="classcbdata.html#aa74f4dc3e220cbc0f0116c4034412a5e">cbdata::FromUserData()</a>, and <a class="el" href="types_8h.html#a9ec306f36d50c7375e74f0d1c55a3a67">INT_MAX</a>.</p>
 
@@ -298,7 +296,7 @@ Variables</h2></td></tr>
 <div class="line">if (<a class="code hl_define" href="cbdata_8h.html#a8a5cb00a2c49df1962e91b4746f79b60">cbdataReferenceValidDone</a>(reference, &amp;<a class="code hl_class" href="classcbdata.html">cbdata</a>)))</div>
 <div class="line">    callback(..., <a class="code hl_class" href="classcbdata.html">cbdata</a>);</div>
 <div class="ttc" id="acbdata_8h_html_a8a5cb00a2c49df1962e91b4746f79b60"><div class="ttname"><a href="cbdata_8h.html#a8a5cb00a2c49df1962e91b4746f79b60">cbdataReferenceValidDone</a></div><div class="ttdeci">#define cbdataReferenceValidDone(var, ptr)</div><div class="ttdef"><b>Definition</b> <a href="cbdata_8h_source.html#l00239">cbdata.h:239</a></div></div>
-<div class="ttc" id="aclasscbdata_html"><div class="ttname"><a href="classcbdata.html">cbdata</a></div><div class="ttdef"><b>Definition</b> <a href="cbdata_8cc_source.html#l00037">cbdata.cc:38</a></div></div>
+<div class="ttc" id="aclasscbdata_html"><div class="ttname"><a href="classcbdata.html">cbdata</a></div><div class="ttdef"><b>Definition</b> <a href="cbdata_8cc_source.html#l00035">cbdata.cc:36</a></div></div>
 </div><!-- fragment --><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">var</td><td>The reference variable. Will be automatically cleared to nullptr </td></tr>
@@ -307,7 +305,7 @@ Variables</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00287">287</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00283">283</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="cbdata_8cc.html#a11032864f50d97173a901bba86aada44">cbdataInternalUnlock()</a>, and <a class="el" href="cbdata_8cc.html#aa6ed5c53b844c6f8f3e7c39daa051835">cbdataReferenceValid()</a>.</p>
 
@@ -329,7 +327,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00243">243</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00239">239</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="cbdata_8cc.html#ad60cc8f2b3ff28071d1a1625105192b7">cbdataRealFree()</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, and <a class="el" href="classcbdata.html#aa74f4dc3e220cbc0f0116c4034412a5e">cbdata::FromUserData()</a>.</p>
 
@@ -361,9 +359,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00178">178</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00175">175</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="cbdata_8cc.html#a832bd3db6da87868de7331a9eec8b860">cbdataCount</a>, <a class="el" href="cbdata_8cc.html#aebdb3f057f589919a6f836d949b4dee6">CbdataTable()</a>, <a class="el" href="classcbdata.html#aee4ea838b5f703926038daa6320ee3ce">cbdata::data</a>, and <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>.</p>
+<p class="reference">References <a class="el" href="cbdata_8cc.html#aebdb3f057f589919a6f836d949b4dee6">CbdataTable()</a>, <a class="el" href="classcbdata.html#aee4ea838b5f703926038daa6320ee3ce">cbdata::data</a>, and <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="cbdata_8cc.html#a022cbbf4b1a733b00450e2c487bf41f4">cbdataInternalFree()</a>, and <a class="el" href="cbdata_8cc.html#a11032864f50d97173a901bba86aada44">cbdataInternalUnlock()</a>.</p>
 
@@ -398,7 +396,7 @@ Variables</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00270">270</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00266">266</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, and <a class="el" href="classcbdata.html#aa74f4dc3e220cbc0f0116c4034412a5e">cbdata::FromUserData()</a>.</p>
 
@@ -429,7 +427,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00094">94</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00092">92</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="cbdata_8cc.html#aa79e99dc24b6a1bd58a6437ff0c0961a">cbdataInternalAlloc()</a>, <a class="el" href="cbdata_8cc.html#ad60cc8f2b3ff28071d1a1625105192b7">cbdataRealFree()</a>, and <a class="el" href="classcbdata.html#aa74f4dc3e220cbc0f0116c4034412a5e">cbdata::FromUserData()</a>.</p>
 
@@ -465,35 +463,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00090">90</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00088">88</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="cbdata_8cc.html#a4f81f4bbffdbddb4f48a2d9b23a31266">cbdataInternalAddType()</a>, and <a class="el" href="cbdata_8cc.html#aa79e99dc24b6a1bd58a6437ff0c0961a">cbdataInternalAlloc()</a>.</p>
-
-</div>
-</div>
-<a id="a832bd3db6da87868de7331a9eec8b860" name="a832bd3db6da87868de7331a9eec8b860"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a832bd3db6da87868de7331a9eec8b860">&#9670;&#160;</a></span>cbdataCount</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="stub__fd_8cc.html#a490d5097953ca1717c1cb2f05251ce45">int</a> cbdataCount = 0</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="cbdata_8cc_source.html#l00026">26</a> of file <a class="el" href="cbdata_8cc_source.html">cbdata.cc</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="cbdata_8cc.html#aa79e99dc24b6a1bd58a6437ff0c0961a">cbdataInternalAlloc()</a>, and <a class="el" href="cbdata_8cc.html#ad60cc8f2b3ff28071d1a1625105192b7">cbdataRealFree()</a>.</p>
 
 </div>
 </div>

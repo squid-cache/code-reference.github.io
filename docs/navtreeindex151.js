@@ -1,8 +1,5 @@
 var NAVTREEINDEX151 =
 {
-"group__FQDNCacheInternal.html#gae5ac1f04c0c840373cafb0f98cae03b1":[7,2,10,0,17],
-"group__FQDNCacheInternal.html#gaf9d3db2969e88ba2bf3d4c338062ef5e":[7,2,10,0,5],
-"group__FileFormatSwapStateAPI.html":[7,16,3],
 "group__FileSystems.html":[7,16],
 "group__IPCacheAPI.html":[7,2,11],
 "group__IPCacheAPI.html#ga01f4fb0a4852b5f21c596b57b75538a4":[7,2,11,10],
@@ -249,5 +246,8 @@ var NAVTREEINDEX151 =
 "heap_8c.html#a1b20d70f1cb202dab3c79f3e935e2439":[10,0,0,3,9,19],
 "heap_8c.html#a1d9477f976ae34193df3c167b46fa3be":[10,0,0,3,9,24],
 "heap_8c.html#a268ab861ec35af399249cf2827114f36":[10,0,0,3,9,12],
-"heap_8c.html#a29d3956dd6e06e14b8ea0f7afa7c123b":[10,0,0,3,9,3]
+"heap_8c.html#a29d3956dd6e06e14b8ea0f7afa7c123b":[10,0,0,3,9,3],
+"heap_8c.html#a2b52c6eb3c2bdd5008df5cff4a8bb08b":[10,0,0,3,9,25],
+"heap_8c.html#a2b6d49ceb1e701a85f7084f8c0c02cfd":[10,0,0,3,9,28],
+"heap_8c.html#a32a1d34ffea09df7d292de57fdf001ca":[10,0,0,3,9,7]
 };

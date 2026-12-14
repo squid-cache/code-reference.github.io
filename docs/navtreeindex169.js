@@ -1,13 +1,7 @@
 var NAVTREEINDEX169 =
 {
-"structSecurity_1_1PeerOptions_1_1flags__.html#a4ea7ae8ddd742fd3beb29967eeae25bb":[8,0,26,18,0,1],
-"structSecurity_1_1PeerOptions_1_1flags__.html#a4ea7ae8ddd742fd3beb29967eeae25bb":[9,0,22,17,0,1],
-"structSecurity_1_1PeerOptions_1_1flags__.html#a54bdba6c2ef396e74bc51a2eb8b157b9":[8,0,26,18,0,2],
-"structSecurity_1_1PeerOptions_1_1flags__.html#a54bdba6c2ef396e74bc51a2eb8b157b9":[9,0,22,17,0,2],
-"structSecurity_1_1PeerOptions_1_1flags__.html#a93d22128af79a084babb665e975ba1c5":[9,0,22,17,0,0],
-"structSecurity_1_1PeerOptions_1_1flags__.html#a93d22128af79a084babb665e975ba1c5":[8,0,26,18,0,0],
-"structSecurity_1_1PeerOptions_1_1flags__.html#ad208ff025709dd9260ec35f8afe70555":[8,0,26,18,0,4],
 "structSecurity_1_1PeerOptions_1_1flags__.html#ad208ff025709dd9260ec35f8afe70555":[9,0,22,17,0,4],
+"structSecurity_1_1PeerOptions_1_1flags__.html#ad208ff025709dd9260ec35f8afe70555":[8,0,26,18,0,4],
 "structSipcIo.html":[9,0,540],
 "structSipcIo.html#a866be58df1a17c01cd1577d5857250c6":[9,0,540,3],
 "structSipcIo.html#a8749813020ab9a62e84c1e03e760c5b5":[9,0,540,0],
@@ -37,12 +31,12 @@ var NAVTREEINDEX169 =
 "structStoreClientStats.html#abdad92e114e63acbf7c5bd419f15e2af":[9,0,583,1],
 "structStoreClientStats.html#ae93f9124a28a446964b08da20c4df134":[9,0,583,4],
 "structStoreClientStats.html#af248c5587b12b8206c3afc3ab12616de":[9,0,583,2],
-"structStore_1_1Disk_1_1Flags.html":[9,0,26,2,1],
 "structStore_1_1Disk_1_1Flags.html":[8,0,30,2,1],
-"structStore_1_1Disk_1_1Flags.html#a1a352de66630e981ff123f10300d2975":[9,0,26,2,1,1],
+"structStore_1_1Disk_1_1Flags.html":[9,0,26,2,1],
 "structStore_1_1Disk_1_1Flags.html#a1a352de66630e981ff123f10300d2975":[8,0,30,2,1,1],
-"structStore_1_1Disk_1_1Flags.html#a702a600b9f7f5855782e82a91010b46b":[9,0,26,2,1,2],
+"structStore_1_1Disk_1_1Flags.html#a1a352de66630e981ff123f10300d2975":[9,0,26,2,1,1],
 "structStore_1_1Disk_1_1Flags.html#a702a600b9f7f5855782e82a91010b46b":[8,0,30,2,1,2],
+"structStore_1_1Disk_1_1Flags.html#a702a600b9f7f5855782e82a91010b46b":[9,0,26,2,1,2],
 "structStore_1_1Disk_1_1Flags.html#a892686aee80b2535e1f2ba1c6f4849ee":[8,0,30,2,1,0],
 "structStore_1_1Disk_1_1Flags.html#a892686aee80b2535e1f2ba1c6f4849ee":[9,0,26,2,1,0],
 "structUFSSwapLogParser__v1__32bs_1_1StoreSwapLogDataOld.html":[9,0,668,0],
@@ -249,5 +243,11 @@ var NAVTREEINDEX169 =
 "struct__store__check__cachable__hist.html#abba3d7f8bb0948fcc25b53e5b3e88223":[9,0,59,8],
 "struct__store__check__cachable__hist.html#aca0277ec1e099e75f68730dc881cbd2f":[9,0,59,4],
 "struct__store__check__cachable__hist.html#ad13d0d5f0403e8fc358fa9a7957ed1f9":[9,0,59,0],
-"struct__store__check__cachable__hist.html#ad7e503e57ef5462ef518ac74aed1fa8f":[9,0,59,9]
+"struct__store__check__cachable__hist.html#ad7e503e57ef5462ef518ac74aed1fa8f":[9,0,59,9],
+"struct__store__check__cachable__hist.html#adf8c46f66e32ca3bcf0875ee3ede97a1":[9,0,59,3],
+"struct__storerepl__entry.html":[9,0,60],
+"struct__storerepl__entry.html#a1091886dfe9342daff4d84f60ff011aa":[9,0,60,0],
+"struct__storerepl__entry.html#a87a24f202e4690c9ea8abceedd8b3f38":[9,0,60,1],
+"struct__strhdr.html":[9,0,61],
+"struct__strhdr.html#a0713226fbd56c8e812032d3c20d7d32b":[9,0,61,1]
 };

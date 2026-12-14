@@ -55,7 +55,6 @@ var neighbors_8cc =
     [ "whichPeer", "neighbors_8cc.html#a35194ab936916470ce011e25834b6572", null ],
     [ "echo_port", "neighbors_8cc.html#a9b08654d548438ab5cf806d4d605ab6e", null ],
     [ "neighborDumpPeers", "neighbors_8cc.html#a4f2ef0cb3a2344aab8ecd924faf291a5", null ],
-    [ "NLateReplies", "neighbors_8cc.html#a7d9b8b2006eddbf1058f8cd894f28798", null ],
     [ "peerCountHandleIcpReply", "neighbors_8cc.html#a956def714ac0ed251dad6f60ff91abfd", null ],
     [ "peerDNSConfigure", "neighbors_8cc.html#a3269559f810fd86a0d91ffe9f24ef758", null ],
     [ "peerProbeConnectDone", "neighbors_8cc.html#a4a27f36856d050c4cbc4adf4041febd0", null ]

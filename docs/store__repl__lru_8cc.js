@@ -19,6 +19,5 @@ var store__repl__lru_8cc =
     [ "lru_walkInit", "store__repl__lru_8cc.html#ab3e45884f40320107c64cf6a33309e10", null ],
     [ "lru_walkNext", "store__repl__lru_8cc.html#a559fae4de3d498d72b346e04ab8181d5", null ],
     [ "repl_guessType", "store__repl__lru_8cc.html#aa13ecc04071ad4882f24e67a434b96cf", null ],
-    [ "createRemovalPolicy_lru", "store__repl__lru_8cc.html#a70ca550d43da0505ecf9236acd8ce864", null ],
-    [ "nr_lru_policies", "store__repl__lru_8cc.html#ac1c1423879f236d74ab24778447cc560", null ]
+    [ "createRemovalPolicy_lru", "store__repl__lru_8cc.html#a70ca550d43da0505ecf9236acd8ce864", null ]
 ];

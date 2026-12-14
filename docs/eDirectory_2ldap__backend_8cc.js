@@ -28,7 +28,6 @@ var eDirectory_2ldap__backend_8cc =
     [ "persistent", "eDirectory_2ldap__backend_8cc.html#a152cc876b7015aa15eccb6ddb60c5459", null ],
     [ "port", "eDirectory_2ldap__backend_8cc.html#a63c89c04d1feae07ca35558055155ffb", null ],
     [ "searchscope", "eDirectory_2ldap__backend_8cc.html#a8388b16fa03e098a5dadd86f2c2a01e4", null ],
-    [ "strip_nt_domain", "eDirectory_2ldap__backend_8cc.html#ac903ce5996f25ab250481500754139e4", null ],
     [ "timelimit", "eDirectory_2ldap__backend_8cc.html#abd8c0390b9b465cc480fbd834d11f230", null ],
     [ "userbasedn", "eDirectory_2ldap__backend_8cc.html#a49f41b39c572d9a20a8942ef5de99998", null ],
     [ "userdnattr", "eDirectory_2ldap__backend_8cc.html#acc554915c1f855e74877efe4aa57d70a", null ],
