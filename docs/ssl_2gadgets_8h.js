@@ -1,6 +1,7 @@
 var ssl_2gadgets_8h =
 [
     [ "SQUID_SSL_SIGN_HASH_IF_NONE", "ssl_2gadgets_8h.html#a43e6998ba110ce6eb47c758eea5fb7fa", null ],
+    [ "ASN1_BIT_STRING_Pointer", "ssl_2gadgets_8h.html#a4bcabeb523dbabf037b0059ed0363053", null ],
     [ "ASN1_INT_Pointer", "ssl_2gadgets_8h.html#ac5bfd62f8685f7454508fd4e4b24177f", null ],
     [ "ASN1_OCTET_STRING_Pointer", "ssl_2gadgets_8h.html#a56b5528e9e21772db1d427d6bac2b952", null ],
     [ "AUTHORITY_KEYID_Pointer", "ssl_2gadgets_8h.html#af5eaae48a84d5d281f335ed64798e3cc", null ],
@@ -11,6 +12,7 @@ var ssl_2gadgets_8h =
     [ "GENERAL_NAME_STACK_Pointer", "ssl_2gadgets_8h.html#a782e9e36407f47f4e0109b27b8accda2", null ],
     [ "TXT_DB_Pointer", "ssl_2gadgets_8h.html#a3bfba25b15c5254ae385f799348fbcfa", null ],
     [ "UniqueCString", "ssl_2gadgets_8h.html#ac93cf2fe6bd416086aff76f3236e75bb", null ],
+    [ "UniqueUnsignedChars", "ssl_2gadgets_8h.html#afb76a1892c52fd1afd7c40078900fe5a", null ],
     [ "X509_EXTENSION_Pointer", "ssl_2gadgets_8h.html#ac7e7cbf2814cb9f2eac6832d9ee6aa80", null ],
     [ "X509_NAME_Pointer", "ssl_2gadgets_8h.html#aaebf8583281775af71dd0b60ea1ef202", null ],
     [ "X509_REQ_Pointer", "ssl_2gadgets_8h.html#a701d9132623117a2595b16536302fbae", null ],
@@ -43,6 +45,7 @@ var ssl_2gadgets_8h =
     [ "OpenCertsFileForReading", "ssl_2gadgets_8h.html#ga4bec1e58f2d659a0bfbab0e5dc6b9d68", null ],
     [ "OpenCertsFileForWriting", "ssl_2gadgets_8h.html#ga0cacd25ed73072f4ea8bdbf5f18e18d6", null ],
     [ "OPENSSL_free_for_c_strings", "ssl_2gadgets_8h.html#a4ebf11fac9d720fab146f601720625b5", null ],
+    [ "OPENSSL_free_for_unsigned_chars", "ssl_2gadgets_8h.html#a02ad3dd49b43be42df824bf6b78475e6", null ],
     [ "ParseAsSimpleDomainNameOrIp", "ssl_2gadgets_8h.html#a1b19b7b79093fd5800d23a9d8cb8027d", null ],
     [ "ParseCommonNameAt", "ssl_2gadgets_8h.html#a662f03e133a5dc6e34453ab561e34de6", null ],
     [ "readCertAndPrivateKeyFromMemory", "ssl_2gadgets_8h.html#gaba5d686e6a11a2ff27714b4bf86c0972", null ],

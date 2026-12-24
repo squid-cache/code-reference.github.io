@@ -130,6 +130,18 @@ Functions</h2></td></tr>
 <tr class="separator:a11f6d89c178024f5d699b5d7403f2e25"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3e24cd14e244f0ce3a82363d92b3a978" id="r_a3e24cd14e244f0ce3a82363d92b3a978"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#a3e24cd14e244f0ce3a82363d92b3a978">printX509Signature</a> (const <a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> &amp;cert, std::string &amp;out)</td></tr>
 <tr class="separator:a3e24cd14e244f0ce3a82363d92b3a978"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a39f1014a716733da55196957d6a51e" id="r_a0a39f1014a716733da55196957d6a51e"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a0a39f1014a716733da55196957d6a51e"><td class="memTemplItemLeft" align="right" valign="top">ASN1_VALUE &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#a0a39f1014a716733da55196957d6a51e">To_ASN1_VALUE</a> (T &amp;v)=delete</td></tr>
+<tr class="separator:a0a39f1014a716733da55196957d6a51e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8db4695f6d9db3577afbd463f43d5c67" id="r_a8db4695f6d9db3577afbd463f43d5c67"><td class="memItemLeft" align="right" valign="top">template&lt;&gt; </td></tr>
+<tr class="memitem:a8db4695f6d9db3577afbd463f43d5c67"><td class="memTemplItemLeft" align="right" valign="top">ASN1_VALUE &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#a8db4695f6d9db3577afbd463f43d5c67">To_ASN1_VALUE&lt; AUTHORITY_KEYID &gt;</a> (AUTHORITY_KEYID &amp;v)</td></tr>
+<tr class="separator:a8db4695f6d9db3577afbd463f43d5c67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae197be3327fba51e022bf1c23b3f0887" id="r_ae197be3327fba51e022bf1c23b3f0887"><td class="memItemLeft" align="right" valign="top">template&lt;&gt; </td></tr>
+<tr class="memitem:ae197be3327fba51e022bf1c23b3f0887"><td class="memTemplItemLeft" align="right" valign="top">ASN1_VALUE &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#ae197be3327fba51e022bf1c23b3f0887">To_ASN1_VALUE&lt; ASN1_BIT_STRING &gt;</a> (ASN1_BIT_STRING &amp;v)</td></tr>
+<tr class="separator:ae197be3327fba51e022bf1c23b3f0887"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad316efaa92b44d146bea0bbe50ea46fe" id="r_ad316efaa92b44d146bea0bbe50ea46fe"><td class="memTemplParams" colspan="2">template&lt;typename SpecificAsnType &gt; </td></tr>
+<tr class="memitem:ad316efaa92b44d146bea0bbe50ea46fe"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="namespaceSsl.html#a56b5528e9e21772db1d427d6bac2b952">Ssl::ASN1_OCTET_STRING_Pointer</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#ad316efaa92b44d146bea0bbe50ea46fe">extensionToAsn</a> (SpecificAsnType &amp;extension, const X509V3_EXT_METHOD &amp;method)</td></tr>
+<tr class="separator:ad316efaa92b44d146bea0bbe50ea46fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a961e32d79df99cd8770fe9f7c5199bcf" id="r_a961e32d79df99cd8770fe9f7c5199bcf"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#a961e32d79df99cd8770fe9f7c5199bcf">mimicAuthorityKeyId</a> (<a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> &amp;cert, <a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> const &amp;mimicCert, <a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> const &amp;issuerCert)</td></tr>
 <tr class="separator:a961e32d79df99cd8770fe9f7c5199bcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a698e185b1b4cd8a22302b586e05535a3" id="r_a698e185b1b4cd8a22302b586e05535a3"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="stub__fd_8cc.html#a490d5097953ca1717c1cb2f05251ce45">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ssl_2gadgets_8cc.html#a698e185b1b4cd8a22302b586e05535a3">mimicExtensions</a> (<a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> &amp;cert, <a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> const &amp;mimicCert, <a class="el" href="namespaceSecurity.html#a925e3b00c386009efff30453a63b0c95">Security::CertPointer</a> const &amp;issuerCert)</td></tr>
@@ -190,7 +202,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <p>Adds a new subjectAltName extension containing Subject CN or returns false expects the caller to check for the existing subjectAltName extension </p>
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00577">577</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00610">610</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>, <a class="el" href="namespaceSsl.html#a662f03e133a5dc6e34453ab561e34de6">Ssl::ParseCommonNameAt()</a>, and <a class="el" href="sbuf_2Stream_8h.html#a6160c2bd5c3883a54866ccfd670ce4b6">ToSBuf()</a>.</p>
 
@@ -232,7 +244,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00971">971</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l01004">1004</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#aba1c4e7ad63fc2204f442126a529939f">asn1timeToGeneralizedTimeStr()</a>.</p>
 
@@ -280,7 +292,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00942">942</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00975">975</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="ssl_2gadgets_8cc.html#adf996c53bb50c138348edc4c69a803f0">asn1time_cmp()</a>.</p>
 
@@ -320,7 +332,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00607">607</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00640">640</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#adb4a4089fd3cb5ba69042a05a8a6cc57">addAltNameWithSubjectCn()</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#afe7c23e9e7cec3f582e753fe2f016624">Ssl::CertificateProperties::commonName</a>, <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#abe15b8d355343b1fa18bab6060f1d0bd">Ssl::CertificateProperties::mimicCert</a>, <a class="el" href="ssl_2gadgets_8cc.html#a698e185b1b4cd8a22302b586e05535a3">mimicExtensions()</a>, <a class="el" href="ssl_2gadgets_8cc.html#a11f6d89c178024f5d699b5d7403f2e25">replaceCommonName()</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a7f540a634da4dc1393dc853a427fb18e">Ssl::CertificateProperties::setCommonName</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a936ed7b81a65aa2bc1f6c707a53722e5">Ssl::CertificateProperties::setValidAfter</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#aae49c04db7ded1e07a8f78be8f620db7">Ssl::CertificateProperties::setValidBefore</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a696da8f4b3c1a1f1429135bb9759280b">Ssl::CertificateProperties::signWithX509</a>, <a class="el" href="openssl_8h.html#a31143b34b6c18cfc8041c7f5359e01b5">X509_getm_notAfter</a>, <a class="el" href="openssl_8h.html#a5e731d1ecda65a2bdebbbd879ee77d89">X509_getm_notBefore</a>, <a class="el" href="openssl_8h.html#af74a8adb3049a9f41f47771ed4355118">X509_set1_notAfter</a>, and <a class="el" href="openssl_8h.html#a7d8c13c89fb549c2aaf144edf219f6f8">X509_set1_notBefore</a>.</p>
 
@@ -362,7 +374,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00738">738</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00771">771</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>.</p>
 
@@ -434,11 +446,54 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <p>Generate a unique serial number based on a <a class="el" href="classSsl_1_1CertificateProperties.html">Ssl::CertificateProperties</a> object for a new generated certificate </p>
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00791">791</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00824">824</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#aa63bc49275f9c3c2a73f01de42c422b0">generateFakeSslCertificate()</a>, <a class="el" href="classSecurity_1_1LockingPointer.html#a096467fd97ca7350962a6c363cc73634">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::reset()</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a696da8f4b3c1a1f1429135bb9759280b">Ssl::CertificateProperties::signWithX509</a>, <a class="el" href="ssl_2gadgets_8cc.html#a49e07afb8022416c2e55fa926989aac6">x509Digest()</a>, and <a class="el" href="ssl_2gadgets_8cc.html#a647af33bda077e377f14c7e9417566f0">x509Pubkeydigest()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__SslCrtdSslAPI.html#ga6d8a7bd1a6180efa04d569b0da798a2b">Ssl::generateSslCertificate()</a>.</p>
+
+</div>
+</div>
+<a id="ad316efaa92b44d146bea0bbe50ea46fe" name="ad316efaa92b44d146bea0bbe50ea46fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad316efaa92b44d146bea0bbe50ea46fe">&#9670;&#160;</a></span>extensionToAsn()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename SpecificAsnType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="namespaceSsl.html#a56b5528e9e21772db1d427d6bac2b952">Ssl::ASN1_OCTET_STRING_Pointer</a> extensionToAsn </td>
+          <td>(</td>
+          <td class="paramtype">SpecificAsnType &amp;&#160;</td>
+          <td class="paramname"><em>extension</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const X509V3_EXT_METHOD &amp;&#160;</td>
+          <td class="paramname"><em>method</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Converts a given certificate extension field value (that uses a given extension method) into an ASN.1 string. </p><dl class="section return"><dt>Returns</dt><dd>nil on conversion failures </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00366">366</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="ssl_2gadgets_8cc.html#a961e32d79df99cd8770fe9f7c5199bcf">mimicAuthorityKeyId()</a>, and <a class="el" href="ssl_2gadgets_8cc.html#a698e185b1b4cd8a22302b586e05535a3">mimicExtensions()</a>.</p>
 
 </div>
 </div>
@@ -488,7 +543,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00692">692</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00725">725</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="group__SslCrtdSslAPI.html#gga87ed0e1c2b78fa6575e2c0c16cff01abadf93cbc7ca41b5e189ef7ec436af8bb8">Ssl::algSignSelf</a>, <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="ssl_2gadgets_8cc.html#a2cf03e3728578c58c1614ffa3fd1c7eb">buildCertificate()</a>, <a class="el" href="ssl_2gadgets_8cc.html#a628fd25e41d2df7a04697fa1def003a1">CreateRsaPrivateKey()</a>, <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>, <a class="el" href="text__backend_8cc.html#a05d179acbd7c4a529c4c1e46acf022e7">hash</a>, <a class="el" href="group__ServerProtocolSSLInternal.html#gae65f31014c5875e4c94bc1b59e793390">setSerialNumber()</a>, <a class="el" href="ssl_2gadgets_8cc.html#a240d8bd5224b2fa4c029b685879689ca">Sign()</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a96a9264cbc454c9b7aff464bdfc113e5">Ssl::CertificateProperties::signAlgorithm</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#af6250b526cf6b3df279810de9544d06f">Ssl::CertificateProperties::signHash</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a02801c0f57427909bdc1bd3f25fc05d9">Ssl::CertificateProperties::signWithPkey</a>, <a class="el" href="classSsl_1_1CertificateProperties.html#a696da8f4b3c1a1f1429135bb9759280b">Ssl::CertificateProperties::signWithX509</a>, and <a class="el" href="ssl_2gadgets_8h.html#a43e6998ba110ce6eb47c758eea5fb7fa">SQUID_SSL_SIGN_HASH_IF_NONE</a>.</p>
 
@@ -530,7 +585,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l01055">1055</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l01088">1088</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__ServerProtocolSSLAPI.html#gadec5bd65942fa62dc3f069a41a3a0a27">Ssl::CommonHostName()</a>, and <a class="el" href="group__ServerProtocolSSLAPI.html#gad32d19ea166f91108ea0e5216c72de55">Ssl::getOrganization()</a>.</p>
 
@@ -578,9 +633,9 @@ Variables</h2></td></tr>
 <p>Check if mimicCert certificate has the Authority Key Identifier extension and if yes add the extension to cert certificate with the same fields if possible. If the issuerCert certificate does not have the Subject Key Identifier extension (required to build the keyIdentifier field of AuthorityKeyIdentifier) then the authorityCertIssuer and authorityCertSerialNumber fields added. </p>
 <p>issuer name and issuer serial</p>
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00359">359</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00400">400</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>.</p>
+<p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#ad316efaa92b44d146bea0bbe50ea46fe">extensionToAsn()</a>, and <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="ssl_2gadgets_8cc.html#a698e185b1b4cd8a22302b586e05535a3">mimicExtensions()</a>.</p>
 
@@ -627,9 +682,9 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <p>Copy certificate extensions from cert to mimicCert. Returns the number of extensions copied. </p>
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00439">439</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00479">479</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="assert_8h.html#a33fa45e42155e69ce8d0da0fd978b351">assert</a>, <a class="el" href="openssl_8h.html#ade9929a7a53a5aa6a647cced35bdf7ac">EVP_PKEY_get0_RSA()</a>, <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>, and <a class="el" href="ssl_2gadgets_8cc.html#a961e32d79df99cd8770fe9f7c5199bcf">mimicAuthorityKeyId()</a>.</p>
+<p class="reference">References <a class="el" href="openssl_8h.html#ade9929a7a53a5aa6a647cced35bdf7ac">EVP_PKEY_get0_RSA()</a>, <a class="el" href="ssl_2gadgets_8cc.html#ad316efaa92b44d146bea0bbe50ea46fe">extensionToAsn()</a>, <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>, and <a class="el" href="ssl_2gadgets_8cc.html#a961e32d79df99cd8770fe9f7c5199bcf">mimicAuthorityKeyId()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="ssl_2gadgets_8cc.html#a2cf03e3728578c58c1614ffa3fd1c7eb">buildCertificate()</a>.</p>
 
@@ -659,7 +714,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00526">526</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00559">559</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="Assure_8h.html#a1fcca4cd6cfc3b9f835aa3652eb0c2f5">Assure</a>, <a class="el" href="debug_2Stream_8h.html#ad8cd33a7d75c0efd4d3fd369dc6a8f13">debugs</a>, and <a class="el" href="namespaceSsl.html#a5de5a46dc3d8d041d1bc963e7cea762a">Ssl::ReportAndForgetErrors()</a>.</p>
 
@@ -703,7 +758,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00301">301</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
-<p class="reference">References <a class="el" href="namespaceSsl.html#a67bc273aa7fec5482fc6bd82e107307b">Ssl::X509_get_signature()</a>.</p>
+<p class="reference">References <a class="el" href="openssl_8h.html#ac95f115b12d5e1776f992de7b777a1a4">ASN1_STRING_get0_data()</a>, and <a class="el" href="namespaceSsl.html#a67bc273aa7fec5482fc6bd82e107307b">Ssl::X509_get_signature()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="group__SslCrtdSslAPI.html#ga66d3cfa4a6d8b7e7067f9928aaf518bb">Ssl::OnDiskCertificateDbKey()</a>.</p>
 
@@ -879,6 +934,79 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a0a39f1014a716733da55196957d6a51e" name="a0a39f1014a716733da55196957d6a51e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a39f1014a716733da55196957d6a51e">&#9670;&#160;</a></span>To_ASN1_VALUE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ASN1_VALUE &amp; To_ASN1_VALUE </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>This helper safely obtains ASN1_VALUE pointers to compatible OpenSSL ASN.1 structures like AUTHORITY_KEYID and ASN1_BIT_STRING while rejecting types that are not known to be ASN1_VALUEs (e.g., X509_EXTENSION). The deleted declaration is specialized below for known compatible structures. </p>
+
+</div>
+</div>
+<a id="ae197be3327fba51e022bf1c23b3f0887" name="ae197be3327fba51e022bf1c23b3f0887"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae197be3327fba51e022bf1c23b3f0887">&#9670;&#160;</a></span>To_ASN1_VALUE&lt; ASN1_BIT_STRING &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">ASN1_VALUE &amp; <a class="el" href="ssl_2gadgets_8cc.html#a0a39f1014a716733da55196957d6a51e">To_ASN1_VALUE</a>&lt; ASN1_BIT_STRING &gt; </td>
+          <td>(</td>
+          <td class="paramtype">ASN1_BIT_STRING &amp;&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00358">358</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+
+</div>
+</div>
+<a id="a8db4695f6d9db3577afbd463f43d5c67" name="a8db4695f6d9db3577afbd463f43d5c67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8db4695f6d9db3577afbd463f43d5c67">&#9670;&#160;</a></span>To_ASN1_VALUE&lt; AUTHORITY_KEYID &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">ASN1_VALUE &amp; <a class="el" href="ssl_2gadgets_8cc.html#a0a39f1014a716733da55196957d6a51e">To_ASN1_VALUE</a>&lt; AUTHORITY_KEYID &gt; </td>
+          <td>(</td>
+          <td class="paramtype">AUTHORITY_KEYID &amp;&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00357">357</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+
+</div>
+</div>
 <a id="a49e07afb8022416c2e55fa926989aac6" name="a49e07afb8022416c2e55fa926989aac6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a49e07afb8022416c2e55fa926989aac6">&#9670;&#160;</a></span>x509Digest()</h2>
 
@@ -904,7 +1032,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <p>Return the SHA1 digest of the DER encoded version of the certificate stored in a BIGNUM </p>
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00767">767</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00800">800</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#a50df001bd266eea5a7089e3be18b5c04">createCertSerial()</a>, and <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>.</p>
 
@@ -936,7 +1064,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00778">778</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ssl_2gadgets_8cc_source.html#l00811">811</a> of file <a class="el" href="ssl_2gadgets_8cc_source.html">gadgets.cc</a>.</p>
 
 <p class="reference">References <a class="el" href="ssl_2gadgets_8cc.html#a50df001bd266eea5a7089e3be18b5c04">createCertSerial()</a>, and <a class="el" href="classSecurity_1_1LockingPointer.html#abd5883cbae01116de745ff8496a65664">Security::LockingPointer&lt; T, UnLocker, Locker &gt;::get()</a>.</p>
 

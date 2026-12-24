@@ -256,7 +256,7 @@ var searchData=
   ['gothello_253',['gotHello',['../classSsl_1_1ServerBio.html#a7c124260bcfe03b7c0ede487c19bf11a',1,'Ssl::ServerBio']]],
   ['gothellofailed_254',['gotHelloFailed',['../classSsl_1_1ServerBio.html#aa15e23d2a38533c9534fd9cb01121d16',1,'Ssl::ServerBio']]],
   ['gotspareallowance_255',['gotSpareAllowance',['../classHappyConnOpener.html#a0b55c36f91a0cf1cd84af46a77576c98',1,'HappyConnOpener']]],
-  ['gperf_5fcase_5fmemcmp_256',['gperf_case_memcmp',['../RegisteredHeadersHash_8cci.html#a71e4ab9b8c763b1b95e50e12420ca958',1,'GPERF_CASE_MEMCMP:&#160;RegisteredHeadersHash.cci'],['../RegisteredHeadersHash_8cci.html#ab08ffc7788b501b91c6b0371284067e3',1,'gperf_case_memcmp(const char *s1, const char *s2, size_t n):&#160;RegisteredHeadersHash.cci']]],
+  ['gperf_5fcase_5fmemcmp_256',['gperf_case_memcmp',['../RegisteredHeadersHash_8cci.html#ab08ffc7788b501b91c6b0371284067e3',1,'gperf_case_memcmp(const char *s1, const char *s2, size_t n):&#160;RegisteredHeadersHash.cci'],['../RegisteredHeadersHash_8cci.html#a71e4ab9b8c763b1b95e50e12420ca958',1,'GPERF_CASE_MEMCMP:&#160;RegisteredHeadersHash.cci']]],
   ['gperf_5fdowncase_257',['gperf_downcase',['../RegisteredHeadersHash_8cci.html#a3154b13ad62a8b05a7e52482471f0cde',1,'gperf_downcase:&#160;RegisteredHeadersHash.cci'],['../RegisteredHeadersHash_8cci.html#a7af62a6fead5d73e803efcf6544733ba',1,'GPERF_DOWNCASE:&#160;RegisteredHeadersHash.cci']]],
   ['grabmimeblock_258',['grabMimeBlock',['../classHttp_1_1One_1_1Parser.html#a8ef66a30d426e420daa0f21ed138706e',1,'Http::One::Parser']]],
   ['grace_259',['grace',['../classexternal__acl.html#ac84436111ea3d41d71576209d0fe5a20',1,'external_acl']]],

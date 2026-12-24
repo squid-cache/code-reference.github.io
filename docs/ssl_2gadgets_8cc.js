@@ -7,6 +7,7 @@ var ssl_2gadgets_8cc =
     [ "createCertSerial", "ssl_2gadgets_8cc.html#a50df001bd266eea5a7089e3be18b5c04", null ],
     [ "CreateRsaPrivateKey", "ssl_2gadgets_8cc.html#a628fd25e41d2df7a04697fa1def003a1", null ],
     [ "createSerial", "ssl_2gadgets_8cc.html#a94dacc918713d123ab41eca487c4eb38", null ],
+    [ "extensionToAsn", "ssl_2gadgets_8cc.html#ad316efaa92b44d146bea0bbe50ea46fe", null ],
     [ "generateFakeSslCertificate", "ssl_2gadgets_8cc.html#aa63bc49275f9c3c2a73f01de42c422b0", null ],
     [ "getSubjectEntry", "ssl_2gadgets_8cc.html#a9f36f6a465a80433d300d35736b39355", null ],
     [ "mimicAuthorityKeyId", "ssl_2gadgets_8cc.html#a961e32d79df99cd8770fe9f7c5199bcf", null ],
@@ -18,6 +19,9 @@ var ssl_2gadgets_8cc =
     [ "Sign", "ssl_2gadgets_8cc.html#a240d8bd5224b2fa4c029b685879689ca", null ],
     [ "signWithDigest", "ssl_2gadgets_8cc.html#a0444a962303c3690fc814ce6ad3c0a9f", null ],
     [ "ThrowErrors", "ssl_2gadgets_8cc.html#af8a759547f3d136092f794d79e013443", null ],
+    [ "To_ASN1_VALUE", "ssl_2gadgets_8cc.html#a0a39f1014a716733da55196957d6a51e", null ],
+    [ "To_ASN1_VALUE< ASN1_BIT_STRING >", "ssl_2gadgets_8cc.html#ae197be3327fba51e022bf1c23b3f0887", null ],
+    [ "To_ASN1_VALUE< AUTHORITY_KEYID >", "ssl_2gadgets_8cc.html#a8db4695f6d9db3577afbd463f43d5c67", null ],
     [ "x509Digest", "ssl_2gadgets_8cc.html#a49e07afb8022416c2e55fa926989aac6", null ],
     [ "x509Pubkeydigest", "ssl_2gadgets_8cc.html#a647af33bda077e377f14c7e9417566f0", null ],
     [ "MaxCnLen", "ssl_2gadgets_8cc.html#a8950ee33dc73b14d41ff87583cc01473", null ]
